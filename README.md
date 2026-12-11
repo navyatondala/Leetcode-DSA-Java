@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0242-valid-anagram) |
 | [0904-fruit-into-baskets](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0992-subarrays-with-k-different-integers) |
@@ -15,11 +16,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0242-valid-anagram) |
 ## Array
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0217-contains-duplicate) |
 | [0287-find-the-duplicate-number](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0287-find-the-duplicate-number) |
 | [0904-fruit-into-baskets](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0992-subarrays-with-k-different-integers) |
