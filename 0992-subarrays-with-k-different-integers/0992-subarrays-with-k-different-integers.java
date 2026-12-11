@@ -1,48 +1,25 @@
 class Solution {
-
     public int subarraysWithKDistinct(int[] nums, int k) {
+        return atMost (nums,k) - atMost(nums,k-1);
 
-        return atMost(nums, k) - atMost(nums, k - 1);
     }
+    private int atMost(int[] nums, int k){
+        int n = nums.length;
+       int l = 0;
+       int count = 0;
+       HashMap<Integer, Integer> map = new HashMap<>();
+       for(int r=0; r<n; r++){
+        map.put(nums[r],map.getOrDefault(nums[r],0)+1);
 
-    public int atMost(int[] nums, int k) {
-
-        if (k < 0) {
-            return 0;
-        }
-
-        HashMap<Integer, Integer> map = new HashMap<>();
-
-        int left = 0;
-        int count = 0;
-
-        for (int right = 0; right < nums.length; right++) {
-
-            // Add current element
-            map.put(nums[right],
-                map.getOrDefault(nums[right], 0) + 1);
-
-            // Shrink window if distinct elements > k
-            while (map.size() > k) {
-
-                map.put(nums[left],
-                    map.get(nums[left]) - 1);
-
-                if (map.get(nums[left]) == 0) {
-                    map.remove(nums[left]);
-                }
-
-                left++;
+        while(map.size()>k){
+            map.put(nums[l],map.get(nums[l])-1);
+            if(map.get(nums[l]) == 0){
+                map.remove(nums[l]);
             }
-
-            // Count valid subarrays
-            count += right - left + 1;
+            l++;
         }
-
-        return count;
+        count += r-l+1;
+       }
+       return count;
     }
 }
-
-
-        
-   
