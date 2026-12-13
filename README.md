@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0242-valid-anagram) |
 | [0523-continuous-subarray-sum](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0560-subarray-sum-equals-k) |
@@ -20,12 +21,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0242-valid-anagram) |
 ## Array
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0229-majority-element-ii) |
 | [0287-find-the-duplicate-number](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0287-find-the-duplicate-number) |
 | [0523-continuous-subarray-sum](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0560-subarray-sum-equals-k) |
@@ -40,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0229-majority-element-ii) |
 | [0992-subarrays-with-k-different-integers](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0992-subarrays-with-k-different-integers) |
 ## Two Pointers
 |  |
@@ -72,4 +76,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0523-continuous-subarray-sum) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
