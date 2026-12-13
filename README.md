@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0217-contains-duplicate](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0242-valid-anagram) |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0242-valid-anagram](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
@@ -38,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0904-fruit-into-baskets](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0992-subarrays-with-k-different-integers) |
 ## Counting
