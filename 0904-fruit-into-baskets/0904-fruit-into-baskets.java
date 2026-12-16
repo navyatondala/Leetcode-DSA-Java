@@ -9,10 +9,12 @@ class Solution {
             count[fruits[i]]++;
             while (set.size()>2){
                 count[fruits[start]]--;
+                 
                 if (count[fruits[start]] == 0) {
                     set.remove(fruits[start]);
                 }
-                start++;
+                 start++;
+               
             }
             max = Math.max(max, i - start + 1);
         }
