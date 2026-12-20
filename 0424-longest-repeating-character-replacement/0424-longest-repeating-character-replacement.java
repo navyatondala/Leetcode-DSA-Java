@@ -7,8 +7,8 @@ class Solution {
             char ch = s.charAt(r);
             freq[ch - 'A']++;
             maxfreq = Math.max(maxfreq, freq[ch-'A']);
-            int windowSize = r-l+1;
-            if(windowSize - maxfreq > k){
+            
+            while((r-l+1) - maxfreq > k){
                 freq[s.charAt(l)-'A']--;
                 l++;
             }
