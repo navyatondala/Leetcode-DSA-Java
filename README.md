@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0018-4sum](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0018-4sum) |
+| [0088-merge-sorted-array](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0242-valid-anagram) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0001-two-sum) |
 | [0018-4sum](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0031-next-permutation) |
+| [0088-merge-sorted-array](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0229-majority-element-ii) |
@@ -72,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0018-4sum](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0031-next-permutation) |
+| [0088-merge-sorted-array](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0088-merge-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0151-reverse-words-in-a-string) |
 | [0287-find-the-duplicate-number](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0287-find-the-duplicate-number) |
 ## Binary Search
