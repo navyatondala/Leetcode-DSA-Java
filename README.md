@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0287-find-the-duplicate-number) |
 | [0523-continuous-subarray-sum](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0560-subarray-sum-equals-k) |
+| [0704-binary-search](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0704-binary-search) |
 | [0904-fruit-into-baskets](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0977-squares-of-a-sorted-array) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0287-find-the-duplicate-number) |
+| [0704-binary-search](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0704-binary-search) |
 ## Bit Manipulation
 |  |
 | ------- |
