@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0069-sqrtx) |
 | [0287-find-the-duplicate-number](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0704-binary-search) |
 ## Bit Manipulation
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0069-sqrtx) |
 | [0523-continuous-subarray-sum](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0523-continuous-subarray-sum) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -122,4 +124,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0128-longest-consecutive-sequence) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
