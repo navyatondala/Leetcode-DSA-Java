@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0001-two-sum) |
 | [0018-4sum](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0031-next-permutation) |
+| [0033-search-in-rotated-sorted-array](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0033-search-in-rotated-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0128-longest-consecutive-sequence) |
 | [0162-find-peak-element](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0162-find-peak-element) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0033-search-in-rotated-sorted-array) |
 | [0069-sqrtx](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0069-sqrtx) |
 | [0162-find-peak-element](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0162-find-peak-element) |
 | [0287-find-the-duplicate-number](https://github.com/navyatondala/Leetcode-DSA-Java/tree/master/0287-find-the-duplicate-number) |
